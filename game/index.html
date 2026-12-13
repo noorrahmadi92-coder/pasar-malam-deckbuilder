@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASAR MALAM — Night Market Deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">PASAR&nbsp;MALAM</div>
+    <div class="stat" id="stat-hp" title="Health"></div>
+    <div class="stat" id="stat-gold" title="Gold coins"></div>
+    <div class="stat" id="stat-floor" title="Market row"></div>
+    <div class="stat" id="stat-deck" title="Cards in deck"></div>
+    <div id="relics" title="Relics"></div>
+    <div id="potions" title="Potions — click to drink"></div>
+    <button id="btn-map" class="topbtn" title="View map (Tab)">Map</button>
+    <button id="btn-mute" class="topbtn" title="Mute (M)">Sound</button>
+  </header>
+  <main id="stage"></main>
+  <footer id="hintbar"></footer>
+</div>
+<script src="src/data.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
